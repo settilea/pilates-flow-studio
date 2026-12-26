@@ -1,0 +1,20 @@
+{
+  "name": "Pilates Flow Studio · Barra y Bandas",
+  "short_name": "Pilates Flow",
+  "description": "Entrenador diario de Pilates en colchoneta con ejercicios sin equipo, barra, barra con elásticos y bandas elásticas.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0e1217",
+  "background_color": "#0e1217",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
